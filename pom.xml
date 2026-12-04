@@ -29,7 +29,7 @@
 
     <!-- Upstream versions (align with your installed artifacts) -->
     <dynamis.core.version>1.0.0</dynamis.core.version>
-    <vectrix.version>2.0.0</vectrix.version>
+    <vectrix.version>4.1.0</vectrix.version>
     <junit.version>5.11.4</junit.version>
   </properties>
 
@@ -45,7 +45,7 @@
       <!-- Vectrix -->
       <dependency>
         <groupId>org.dynamisengine</groupId>
-        <artifactId>vectrix</artifactId>
+        <artifactId>vectrix-core</artifactId>
         <version>${vectrix.version}</version>
       </dependency>
 
