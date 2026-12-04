@@ -29,6 +29,33 @@ jobs:
           echo "MAVEN_REPOSITORY=$repo" >> "$GITHUB_ENV"
           echo "MAVEN_OPTS=${MAVEN_OPTS:-} -Dmaven.repo.local=$repo -Daether.remoteRepositoryFilter.groupId=true" >> "$GITHUB_ENV"
           echo "MAVEN_ARGS=--settings $repo/ci-settings.xml" >> "$GITHUB_ENV"
+      - name: Install dynamis-parent 1.0.1
+        shell: bash
+        run: |
+          cd "$(mktemp -d "$RUNNER_TEMP/dynamis-parent.XXXXXXXX")"
+          archive=dynamis-parent-1.0.1-maven.zip
+          curl -fsSL --retry 3 -o "$archive" "https://github.com/ljramones/dynamis-parent/releases/download/v1.0.1/$archive"
+          echo "255cb2855ca4829ac965c10b99d61c046fd1b9b4b0f46ddaaade1c54ed761bff  $archive" | shasum -a 256 -c -
+          unzip -q "$archive"
+          sh dynamis-parent-1.0.1/install.sh "-Dmaven.repo.local=$MAVEN_REPOSITORY"
+      - name: Install dynamis-parent 1.0.0
+        shell: bash
+        run: |
+          cd "$(mktemp -d "$RUNNER_TEMP/dynamis-parent.XXXXXXXX")"
+          archive=dynamis-parent-1.0.0-maven.zip
+          curl -fsSL --retry 3 -o "$archive" "https://github.com/ljramones/dynamis-parent/releases/download/v1.0.0/$archive"
+          echo "aa59dbece47f3cfc6355a8394d5295f3a96a9f95dde858fb4f503e001b824606  $archive" | shasum -a 256 -c -
+          unzip -q "$archive"
+          sh dynamis-parent-1.0.0/install.sh "-Dmaven.repo.local=$MAVEN_REPOSITORY"
+      - name: Install dynamis-core 1.0.0
+        shell: bash
+        run: |
+          cd "$(mktemp -d "$RUNNER_TEMP/dynamis-core.XXXXXXXX")"
+          archive=dynamis-core-1.0.0-maven.zip
+          curl -fsSL --retry 3 -o "$archive" "https://github.com/ljramones/DynamisCore/releases/download/maven-1.0.0/$archive"
+          echo "427f3e8d4a4adb637089de4dfa851701ba54cd9265f84851ed55fa51e5674702  $archive" | shasum -a 256 -c -
+          unzip -q "$archive"
+          sh dynamis-core-1.0.0/install.sh "-Dmaven.repo.local=$MAVEN_REPOSITORY"
       - name: Install Vectrix 4.1.0
         shell: bash
         run: |
