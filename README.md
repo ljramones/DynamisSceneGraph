@@ -20,7 +20,7 @@ DynamisSceneGraph owns authoritative scene hierarchy, transform propagation, bou
 
 - `scene-api`: contracts and DTOs (`SceneGraph`, `SceneNodeId`, `RenderScene`, batched extraction DTOs).
 - `scene-core`: implementation (`DefaultSceneGraph`) with hierarchy, dirty propagation, bounds, culling, queries, and batching.
-- `scene-runtime`: reserved for runtime helpers/integration utilities.
+- `demo/demo-projection` saves an ECS world with DynamisSession, reloads it, and rebuilds the scene projection. The default build runs its integration test.
 
 ## Current Capabilities
 

@@ -11,11 +11,11 @@ import org.dynamisengine.scenegraph.demo.projection.codecs.TranslationCodec;
 import org.dynamisengine.scenegraph.demo.projection.components.BoundsSphereComponent;
 import org.dynamisengine.scenegraph.demo.projection.components.RenderableComponent;
 import org.dynamisengine.scenegraph.demo.projection.components.TranslationComponent;
-import org.dynamissession.api.model.EcsSnapshot;
-import org.dynamissession.api.model.SaveGame;
-import org.dynamissession.api.model.SaveMetadata;
-import org.dynamissession.core.codec.DefaultCodecRegistry;
-import org.dynamissession.runtime.DefaultSessionManager;
+import org.dynamisengine.session.api.model.EcsSnapshot;
+import org.dynamisengine.session.api.model.SaveGame;
+import org.dynamisengine.session.api.model.SaveMetadata;
+import org.dynamisengine.session.core.codec.DefaultCodecRegistry;
+import org.dynamisengine.session.runtime.DefaultSessionManager;
 import org.dynamisengine.vectrix.affine.Transformf;
 import org.dynamisengine.vectrix.core.Vector3f;
 
