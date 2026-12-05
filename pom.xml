@@ -20,7 +20,7 @@
   <modules>
     <module>scene-api</module>
     <module>scene-core</module>
-    <module>scene-runtime</module>
+    <module>demo</module>
   </modules>
 
   <properties>

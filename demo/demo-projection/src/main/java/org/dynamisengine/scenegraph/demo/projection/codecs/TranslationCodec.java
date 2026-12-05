@@ -1,6 +1,6 @@
 package org.dynamisengine.scenegraph.demo.projection.codecs;
 
-import org.dynamissession.api.codec.ComponentCodec;
+import org.dynamisengine.session.api.codec.ComponentCodec;
 import org.dynamisengine.scenegraph.demo.projection.components.TranslationComponent;
 
 import java.io.ByteArrayInputStream;

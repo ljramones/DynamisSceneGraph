@@ -2,10 +2,10 @@ package org.dynamisengine.scenegraph.demo.projection;
 
 import org.dynamisengine.ecs.api.world.World;
 import org.dynamisengine.ecs.core.DefaultWorld;
-import org.dynamissession.api.model.EcsSnapshot;
-import org.dynamissession.api.model.SaveGame;
-import org.dynamissession.api.model.SaveMetadata;
-import org.dynamissession.runtime.DefaultSessionManager;
+import org.dynamisengine.session.api.model.EcsSnapshot;
+import org.dynamisengine.session.api.model.SaveGame;
+import org.dynamisengine.session.api.model.SaveMetadata;
+import org.dynamisengine.session.runtime.DefaultSessionManager;
 import org.junit.jupiter.api.Test;
 
 import java.nio.file.Files;

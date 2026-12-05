@@ -11,7 +11,7 @@
   <packaging>pom</packaging>
 
   <name>DynamisSceneGraph Demos</name>
-  <description>Standalone demos for DynamisSceneGraph (not part of main reactor).</description>
+  <description>Demos for DynamisSceneGraph.</description>
 
   <modules>
     <module>demo-projection</module>
@@ -24,8 +24,8 @@
     <junit.version>5.11.4</junit.version>
 
     <scenegraph.version>1.0.0-SNAPSHOT</scenegraph.version>
-    <ecs.version>1.0.0-SNAPSHOT</ecs.version>
-    <session.version>1.0.0-SNAPSHOT</session.version>
+    <ecs.version>1.0.0</ecs.version>
+    <session.version>1.0.0</session.version>
     <vectrix.version>4.1.0</vectrix.version>
   </properties>
 
